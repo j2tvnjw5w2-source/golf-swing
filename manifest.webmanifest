@@ -1,0 +1,17 @@
+{
+  "name": "ゴルフスイング解析",
+  "short_name": "スイング解析",
+  "description": "スイングの動画から、テンポ・頭や腰の動き・腕の伸びなどを解析します。動画はスマホの中だけで処理します。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f7f5",
+  "theme_color": "#1d6b45",
+  "lang": "ja",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
